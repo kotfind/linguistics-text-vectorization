@@ -18,6 +18,13 @@
         with pypkgs; [
           ipykernel
           jupyterlab
+          jupyterlab-lsp
+          python-lsp-server
+
+          numpy
+          pandas
+          matplotlib
+          scikit-learn
         ]);
 
       shell = mkShell {
